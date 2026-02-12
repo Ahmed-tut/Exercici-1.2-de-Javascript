@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    border-collapse: collapse;
+
+}
+
+.titan-one{
+  font-family: "Titan One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+main{
+    background-image: url(../IMG/1.2\ -\ fondo-matrix.jpg);
+    z-index: -10;
+    
+}
+
+.ordenador{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    z-index: 10;
+}
+
+.fondo-pantalla{
+    display: block;
+    position: absolute;
+    width: 250px;
+    height: 170px;
+    top: 170px;
+    left: 649px;
+    background-color: black;
+    color: green; 
+}
+
+#linea1{
+    font-family: 'Courier New', Courier, monospace;
+    /* font-size: 50px; */
+    line-height: 1.5;
+}
